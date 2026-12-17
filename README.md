@@ -6,13 +6,14 @@
 
 ### *Navigate latent space with precision flight instruments, not lottery prompts.*
 
-**A ComfyUI custom node suite by [Form & Noise](https://github.com/form-and-noise)** &nbsp;|&nbsp; 🟢 Stabilized
+**A ComfyUI custom node suite by Aarik Wells · [Form & Noise](https://github.com/FormAndNoise)**
 
-[![Tests](https://img.shields.io/badge/tests-220%20passed%2C%200%20failed-brightgreen?style=flat-square)](./wiki/concepts/lamnr_framework.md)
-[![GPU Certified](https://img.shields.io/badge/GPU-RTX%203060%20live%20run-blue?style=flat-square)](./wiki/visual_asset_index.md)
+[![Tests](https://img.shields.io/badge/test__suite-225%20test%20functions-2E7D32?style=flat-square)](./test_suite/)
+[![Hardware Tested](https://img.shields.io/badge/tested-RTX%203060%2012GB-blue?style=flat-square)](./wiki/visual_asset_index.md)
 [![ComfyUI](https://img.shields.io/badge/ComfyUI-compatible-orange?style=flat-square)](https://github.com/comfyanonymous/ComfyUI)
 [![SDXL](https://img.shields.io/badge/SDXL-4ch-teal?style=flat-square)](./wiki/concepts/channel_architecture.md)
 [![FLUX.1](https://img.shields.io/badge/FLUX.1-16ch-purple?style=flat-square)](./wiki/concepts/channel_architecture.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-D45500.svg?style=flat-square)](LICENSE)
 
 > 🎙️ **Flight Deck Announcement**: *"Ladies and gentlemen, please stow your random seed generators in the upright position. We have reached cruising altitude in $\mathbb{R}^{65,536}$ and the slot machine is officially out of service."*
 
@@ -58,9 +59,9 @@ Every diffusion artist knows the feeling: you have a vivid creative vision, but 
 | **Steer atmosphere with words** ("golden hour soft cinematic")             | 🌉 [Cross-Modal Bridge](./wiki/nodes/crossmodal_bridge.md)                                  | Calibrated keyword-to-subspace signature projection   |
 | **Survey 9 variations in a 2D grid**                                       | 🗺️ [Manifold Explorer](./wiki/nodes/manifold_explorer.md)                                  | Orthogonal 2D topological surface mapping             |
 | **Generate seamless 360° animation loops**                                 | 🔄 [Circular Orbit](./wiki/nodes/circular_orbit.md)                                         | Constant-radius closed-loop geodesic trajectories     |
-| **Lock brand lighting across 1,000 products**                              | 📍 [GPS Anchor](./wiki/nodes/gps_anchor.md) + 📂 [GPS Load](./wiki/nodes/gps_load.md)            | Cryptographic coordinate hashing & disk caching       |
+| **Save and reuse lighting coordinates across product sets**                | 📍 [GPS Anchor](./wiki/nodes/gps_anchor.md) + 📂 [GPS Load](./wiki/nodes/gps_load.md)            | Coordinate SHA-256 hashing & JSON disk caching        |
 | **Dial one attribute without changing others**                             | 🎚️ [Semantic Slider](./wiki/nodes/semantic_slider.md)                                      | Real-time SVD/PCA batch covariance decomposition      |
-| **Swap material, lock 100% silhouette**                                    | 🔀 [Channel Split](./wiki/nodes/channel_split.md) + 🔁 [Merge](./wiki/nodes/channel_merge.md)    | Subspace frequency band decoupling (4ch / 16ch)       |
+| **Swap materials while preserving silhouette**                             | 🔀 [Channel Split](./wiki/nodes/channel_split.md) + 🔁 [Merge](./wiki/nodes/channel_merge.md)    | Subspace frequency band decoupling (4ch / 16ch)       |
 | **Eliminate posterization & black outlines**                               | 🛡️ [Latent Stabilizer](./wiki/nodes/latent_stabilizer.md)                                  | Low-rank Woodbury MMSE denoiser & variance truncation |
 | **Audit latent probability & OOD distance**                                | 📊 [Diagnostics](./wiki/nodes/diagnostics.md) + 📡 [Telemetry](./wiki/nodes/latent_telemetry.md) | Exact log-likelihood & Mahalanobis distance scoring   |
 
@@ -74,7 +75,7 @@ Every diffusion artist knows the feeling: you have a vivid creative vision, but 
 
 <table>
 <tr>
-<td align="center"><img src="assets/brand/gimbal_02_cinematic_steering_showcase.png" width="380"/><br/><strong>Workflow 02: Cinematic Steering</strong><br/><em>100% vehicle silhouette lock with text-steered cyberpunk lighting.</em></td>
+<td align="center"><img src="assets/brand/gimbal_02_cinematic_steering_showcase.png" width="380"/><br/><strong>Workflow 02: Cinematic Steering</strong><br/><em>Silhouette-preserving lighting shift using Orthogonal Projection (denoise 0.55, CFG 3.8).</em></td>
 <td align="center"><img src="assets/brand/gimbal_08_harmonic_orbiter_showcase.png" width="380"/><br/><strong>Workflow 08: Harmonic Orbiter</strong><br/><em>Constant-radius closed-loop geodesic 360° tour.</em></td>
 </tr>
 <tr>
@@ -91,6 +92,15 @@ Every diffusion artist knows the feeling: you have a vivid creative vision, but 
 | `GimbalCompass_Pro` SLERP $t=0.50$ | `GimbalCrossModalBridge` + Orthogonal | `GimbalManifold_Explorer` 3×3 grid | `GimbalSemanticSlider` PC-0 $\pm 1.5$ |
 
 > 📁 **Explore all 206 test renders and 3 interactive HTML HUD galleries in the [Visual Asset & Gallery Index](./wiki/visual_asset_index.md)**.
+
+### What Works Today, Test Conditions & Known Limitations
+
+- **What works today**: All 19 ComfyUI nodes load under `Gimbal/*`, supporting 4-channel (SD 1.5 / SDXL) and 16-channel (SD 3.5 / FLUX.1) latent tensors, GPS JSON waypoint save/reload, 2D manifold grids, circular orbits, channel splitting/merging, and latent diagnostics.
+- **How it was tested**: Verified across 225 test functions in [`test_suite/`](./test_suite/) (unit math tests plus live ComfyUI API workflow tests) and 206 archived visual renders generated on a local NVIDIA RTX 3060 (12 GB VRAM). See [Failure Case Studies & Remediations](./wiki/concepts/failure_case_studies.md) for documented failure modes caught during test runs.
+- **Known limitations**:
+  - **Silhouette and geometry preservation is empirical, not an absolute 100% lock.** Results depend on keeping refinement denoise in the `0.45–0.60` range, lowering CFG to `3.5–4.5`, and pairing aggressive steering with `GimbalLatentStabilizer`.
+  - **Checkpoint and domain variance**: Channel separation and Cross-Modal Bridge keyword projections behave differently across SDXL vs. FLUX checkpoints and across subjects; tune strength and denoise per checkpoint.
+  - **Timing matters**: Concept blending (SLERP) works cleanly on Step-0 initial noise, whereas mid-denoise blending produces boundary artifacts.
 
 ---
 
@@ -109,10 +119,10 @@ Every diffusion artist knows the feeling: you have a vivid creative vision, but 
 cd ComfyUI/custom_nodes
 
 # 2. Clone the repository
-git clone https://github.com/form-and-noise/ComfyUI-Gimbal.git
+git clone https://github.com/FormAndNoise/Gimbal-comfy.git
 
 # 3. Install requirements
-pip install -r ComfyUI-Gimbal/requirements.txt
+pip install -r Gimbal-comfy/requirements.txt
 
 # 4. Restart ComfyUI
 ```
@@ -185,7 +195,7 @@ Traditional diffusion treats latent tensors as random noise that the UNet denois
 
 ### Tutorial 2: Natural Language Lighting Steering
 
-**Goal**: Take an existing car or portrait and change the atmosphere to "Cyberpunk Midnight" while locking the vehicle silhouette 100%.
+**Goal**: Take an existing car or portrait and shift the atmosphere toward "Cyberpunk Midnight" while preserving the subject silhouette as closely as possible under Orthogonal Projection.
 
 ```
 [Base Latent: Studio Car Render] ──┐
@@ -288,7 +298,7 @@ Traditional diffusion treats latent tensors as random noise that the UNet denois
 | **06** | **Architecture Material Matrix** | Cross-Modal + Manifold | 2D material $\times$ elevation architectural sweep. | [wf_06_arch_material_matrix.md](./wiki/workflows/wf_06_arch_material_matrix.md) |
 | **07** | **Likeness Isolator** | Likeness Isolator + Compass | Differential LoRA identity token isolation. | [wf_07_likeness_isolator.md](./wiki/workflows/wf_07_likeness_isolator.md) |
 | **08** | **Harmonic Orbiter** | Circular Orbit (Geodesic) | Constant-radius closed-loop 360° architectural/product tour. | [wf_08_harmonic_orbiter.md](./wiki/workflows/wf_08_harmonic_orbiter.md) |
-| **09** | **Subspace Material Matrix** | Channel Split + Merge + Stabilizer | Subspace frequency band decoupling (100% silhouette lock). | [wf_09_subspace_material.md](./wiki/workflows/wf_09_subspace_material.md) |
+| **09** | **Subspace Material Matrix** | Channel Split + Merge + Stabilizer | Subspace frequency band decoupling for silhouette-preserving material swaps. | [wf_09_subspace_material.md](./wiki/workflows/wf_09_subspace_material.md) |
 | **10** | **Pro Multi-Instrument Pipeline**| Full Chained Flight Deck | End-to-end multi-instrument production validation. | [wf_10_pro_pipeline.md](./wiki/workflows/wf_10_pro_pipeline.md) |
 
 ---
@@ -312,24 +322,19 @@ For power users, machine learning engineers, and researchers seeking the mathema
 
 ---
 
-## 🙏 Acknowledgments & Co-Pilot Attribution
+## Role & Development Method
 
-This project exists at the intersection of human architectural direction and high-dimensional synthetic collaboration. Deep gratitude is owed to the multi-agent AI flight crew who filled specialized roles across mathematical modeling, CUDA optimization, documentation drafting, and refactoring:
+**Aarik Wells · [Form & Noise](https://github.com/FormAndNoise)**
 
-### The AI Flight Deck
-* **Anthropic:** Claude 3.5 / 3.7 Sonnet *(Architectural refactoring & core node logic)*
-* **Google DeepMind:** Gemini 3.1 Pro & Gemini 3.7 Flash *(Research synthesis & telemetry pipeline design)*
-* **DeepSeek:** DeepSeek V3 / R1 / 4 Pro *(low-rank tensor calculus)*
-* **Moonshot AI:** Kimi k3 *(Long-context analysis & codebase indexing)*
-* **Zhipu AI:** GLM-5.2 *(Mathematical derivations & logic audits)*
-* **Xiaomi:** MiMo 2.5 Pro *(Subspace routing & auxiliary pipeline support)*
-* **Laguna:** Laguna S2 *(Specialized inference tasks and workflow testing)*
+I directed the product design, technical constraints, workflows, and verification for this project. AI systems generated the source code; I do not hand-write the implementation. I test each build against real ComfyUI render runs, log visual and mathematical failures (documented in [Failure Case Studies & Remediations](./wiki/concepts/failure_case_studies.md)), and direct remediation—often using independent cross-model reviews as an extra check, not a guarantee.
 
----
-
-### Foundational Grounding
+### Personal Acknowledgments
 * **Christina:** For the breath, clarity, and perseverance through deep debugging sessions.
 * **Kyle:** For endless patience, belief, and foundational support behind the scenes.
+
+## License
+
+[MIT License](LICENSE) — Copyright (c) 2026 Aarik Wells (Form & Noise).
 
 ## 📚 Research & Theoretical Foundations
 
@@ -350,6 +355,3 @@ Gimbal's mathematical core and latent flight dynamics are grounded in foundation
 * **Statistical Telemetry & Manifold Regularization:**
   * Lee, K., Lee, K., Lee, H., & Shin, J. (2018). *A Simple Unified Framework for Detecting Out-of-Distribution Samples (Mahalanobis Distance)*. NeurIPS.
   * Brock, A., Donahue, J., & Simonyan, K. (2018). *Large Scale GAN Training for High Fidelity Natural Image Synthesis (Truncation)*. ICLR.
-
-
-</div>
