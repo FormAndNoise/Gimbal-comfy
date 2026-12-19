@@ -150,4 +150,4 @@ Here's the complete wiring for the **Subspace Material Matrix** workflow:
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

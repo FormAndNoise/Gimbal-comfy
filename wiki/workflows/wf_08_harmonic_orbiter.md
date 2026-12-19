@@ -1,4 +1,4 @@
-﻿<!-- Gimbal Node Suite — Form & Noise Atelier -->
+﻿<!-- Gimbal Node Suite — Form & Noise -->
 <!-- Navigate latent space with precision flight instruments, not lottery prompts. -->
 
 # 🔄 Workflow 08: Harmonic Orbiter
@@ -183,5 +183,5 @@ ffmpeg -framerate 24 -pattern_type glob -i "output/*.png" \
 
 ---
 
-*Gimbal Node Suite — Form & Noise Atelier*
+*Gimbal Node Suite — Form & Noise*
 *Navigate latent space with precision flight instruments, not lottery prompts.*

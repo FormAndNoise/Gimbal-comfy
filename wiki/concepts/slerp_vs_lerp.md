@@ -149,4 +149,4 @@ These are implemented in `gimbal_latent_math.py` as the **E13 Numerical Safeguar
 
 ---
 
-*Part of the **Gimbal Node Suite** documentation · Form & Noise Atelier*
+*Part of the **Gimbal Node Suite** documentation · Form & Noise*

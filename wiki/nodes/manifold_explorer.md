@@ -245,4 +245,4 @@ If `center_latent` contains a `noise_mask`, it is automatically expanded or repe
 
 ---
 
-*Form & Noise Atelier — Gimbal Node Suite*
+*Form & Noise — Gimbal Node Suite*

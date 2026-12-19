@@ -34,4 +34,4 @@
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

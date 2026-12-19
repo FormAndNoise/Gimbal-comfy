@@ -71,4 +71,4 @@ When executing metric or transform operations, `op_telemetry` emits structured d
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

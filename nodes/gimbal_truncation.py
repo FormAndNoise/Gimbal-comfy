@@ -4,7 +4,7 @@ from typing import Dict, Any, Tuple, Optional
 
 class GimbalTruncation:
     """
-    [Form & Noise Atelier — Gimbal Node Suite]
+    [Form & Noise — Gimbal Node Suite]
     
     StyleGAN2-style latent variance truncation and centroid shrinkage.
     Compresses outliers toward distribution mean (psi < 1.0) to eliminate fried artifacts,

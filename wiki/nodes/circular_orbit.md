@@ -164,4 +164,4 @@ Guarantees u_hat ⊥ v_hat in R^D.
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

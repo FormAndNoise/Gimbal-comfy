@@ -258,7 +258,7 @@ def write_master_dossier_markdown_files():
         f.write("""# 00: Gimbal Node Suite — Master Technical Dossier & Documentation Handoff
 
 Latent space flight instruments for visual generative artists (ComfyUI Custom Node Suite).
-Package: `ComfyUI-Gimbal` | Brand Identity: Form & Noise Atelier (Loose Endorsed Family).
+Package: `ComfyUI-Gimbal` | Brand Identity: Form & Noise (Loose Endorsed Family).
 
 ---
 
@@ -279,7 +279,7 @@ D:/Gimbal_Documentation_Handoff_Package/
 ├── 03_WORKFLOW_SPECIFICATIONS.md           <- Official 10 SDXL + 7 FLUX Workflow Reference Guides
 ├── 04_IMAGE_AND_TELEMETRY_INDEX.md         <- Human-Readable Visual Asset Inventory
 ├── 04_IMAGE_AND_TELEMETRY_INDEX.json       <- Machine-Readable Image & Telemetry Metadata
-├── 05_BRAND_STANDARDS.md                   <- Form & Noise Atelier Loose Endorsed Family Brand Law
+├── 05_BRAND_STANDARDS.md                   <- Form & Noise Loose Endorsed Family Brand Law
 ├── nodes/                                  <- Complete Python Node Implementations (25 Classes)
 ├── workflows/
 │   ├── ui/                                 <- 10 Official ComfyUI Web Drag-and-Drop Workflows
@@ -518,7 +518,7 @@ Complete operational specifications for all 10 canonical workflows across SDXL 1
 
     # 05_BRAND_STANDARDS.md
     with open(DST_ROOT / "05_BRAND_STANDARDS.md", "w", encoding="utf-8") as f:
-        f.write("""# 05: Form & Noise Atelier Brand Standards (Gimbal)
+        f.write("""# 05: Form & Noise Brand Standards (Gimbal)
 
 Design system and visual guidelines for the Gimbal Node Suite under the Loose Endorsed Family portfolio identity.
 
@@ -529,9 +529,9 @@ Design system and visual guidelines for the Gimbal Node Suite under the Loose En
 | Role | Token Name | Hex Value | Usage |
 | :--- | :--- | :--- | :--- |
 | **Primary Accent** | Instrument Teal | `#0E8A8A` (Dark: `#35B8B8`) | Primary brand accent, HUD wireframes, active states |
-| **House Metal** | Atelier Bronze | `#D45500` | Portfolios, secondary indicators, hardware badges |
+| **House Metal** | Iron Oxide Rust | `#D45500` | Portfolios, secondary indicators, hardware badges |
 | **Ground (Dark)** | Void Dark | `#0B0B0B` | Default application backdrop, dark UI surfaces |
-| **Ground (Light)**| Atelier Paper | `#F6F1EA` | Editorial print ground, documentation light mode |
+| **Ground (Light)**| Paper | `#F6F1EA` | Editorial print ground, documentation light mode |
 | **Ink (Dark)** | Obsidian Ink | `#141414` | Card containers, elevated surfaces |
 | **Ink (Light)** | Crisp Text | `#F2EEE8` | Primary body typography and headers |
 

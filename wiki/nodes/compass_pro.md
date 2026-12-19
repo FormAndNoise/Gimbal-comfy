@@ -257,4 +257,4 @@ The final result is explicitly cast back to `dtype` after all operations to prev
 
 ---
 
-*Form & Noise Atelier — Gimbal Node Suite*
+*Form & Noise — Gimbal Node Suite*

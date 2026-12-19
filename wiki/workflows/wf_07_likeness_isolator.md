@@ -61,4 +61,4 @@ When training character LoRAs, style and lighting from training photos often ble
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

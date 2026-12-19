@@ -146,4 +146,4 @@ The stabilizer runs these operations in sequence:
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

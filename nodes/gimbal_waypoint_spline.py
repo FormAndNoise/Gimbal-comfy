@@ -11,7 +11,7 @@ except ImportError:
 
 class GimbalWaypointSpline:
     """
-    [Form & Noise Atelier — Gimbal Node Suite]
+    [Form & Noise — Gimbal Node Suite]
     
     Generates a continuous flight trajectory traversing N arbitrary waypoint latents.
     Supports Spherical SLERP, Catmull-Rom Spherical Splines, and Geodesic Constant-Velocity reparameterization.

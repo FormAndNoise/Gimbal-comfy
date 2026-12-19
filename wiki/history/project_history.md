@@ -113,7 +113,7 @@ Each failure was analyzed, remediated, and retested. Runs 5 and 6 produced the f
 
 ### Phase 4 — Rebranding: "Gimbal"
 
-With the technical foundation certified, the project moved to formal branding under **Form & Noise Atelier** as part of the **Loose Endorsed Family** of creative tools.
+With the technical foundation certified, the project moved to formal branding under **Form & Noise** as part of the **Loose Endorsed Family** of creative tools.
 
 The name **Gimbal** was chosen for precision and resonance:
 - A gimbal is a mechanical system that maintains orientation in space — a compass stabilizer, an attitude indicator, the instrument that lets a camera stay level while everything around it moves.
@@ -121,9 +121,9 @@ The name **Gimbal** was chosen for precision and resonance:
 
 The product name change from Wayfinder → Gimbal reflected the matured scope: this was no longer an experimental tool for finding things; it was a precision instrument for controlled navigation.
 
-**Brand specification** was written and standardized under the Form & Noise Atelier Loose Endorsed Family identity system:
+**Brand specification** was written and standardized under the Form & Noise Loose Endorsed Family identity system:
 - Primary Accent: Instrument Teal `#0E8A8A` (dark: `#35B8B8`)
-- House Metal: Atelier Bronze `#D45500`
+- House Metal: Iron Oxide Rust `#D45500`
 - Symbol: 24×24u canvas, 1.75u stroke, round joins, exactly one circular state pip at 2.0–2.5u
 - Typography: Space Grotesk (display), Inter (UI), IBM Plex Mono (code)
 - Lockup: `[Symbol] Gimbal — Navigate latent space with precision flight instruments, not lottery prompts.`
@@ -161,7 +161,7 @@ The handoff package was compiled and the documentation was written.
 | 1 | Early | SLERP upgrade, Gaussian Annulus discovery, 4ch/16ch architecture |
 | 2 | Mid | LAMNr framework, E1–E13 equations, Stabilizer/Telemetry nodes |
 | 3 | Late | Run 4 failures, remediation campaign (Run 5/6), gallery certification |
-| 4 | Final | Gimbal rebrand, Form & Noise Atelier identity, full node suite |
+| 4 | Final | Gimbal rebrand, Form & Noise identity, full node suite |
 | 5 | Certified | 220 unit tests, 10/10 workflows, FLUX.1 + SDXL certified |
 
 ---
@@ -177,4 +177,4 @@ The LAMNr framework deliberately deferred a few capabilities for future developm
 ---
 
 *The math is frozen. The instruments are calibrated. Navigate with precision.*  
-*Form & Noise Atelier — Gimbal Node Suite*
+*Form & Noise — Gimbal Node Suite*

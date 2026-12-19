@@ -152,4 +152,4 @@ The Gaussian Annulus theorem applies identically to both. The shell radius, SLER
 
 ---
 
-*Page maintained by Form & Noise Atelier · Gimbal Node Suite documentation*
+*Page maintained by Form & Noise · Gimbal Node Suite documentation*

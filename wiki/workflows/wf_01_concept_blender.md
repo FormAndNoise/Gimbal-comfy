@@ -1,4 +1,4 @@
-﻿<!-- Gimbal Node Suite — Form & Noise Atelier -->
+﻿<!-- Gimbal Node Suite — Form & Noise -->
 <!-- Navigate latent space with precision flight instruments, not lottery prompts. -->
 
 # 🧭 Workflow 01: Concept Blender
@@ -151,5 +151,5 @@ Set `strength` as a ComfyUI primitive connected to a float sequence node. Each q
 
 ---
 
-*Gimbal Node Suite — Form & Noise Atelier*
+*Gimbal Node Suite — Form & Noise*
 *Navigate latent space with precision flight instruments, not lottery prompts.*

@@ -135,4 +135,4 @@ Where ψ < 1 shrinks variance toward the centroid. Think of it as the "safety va
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

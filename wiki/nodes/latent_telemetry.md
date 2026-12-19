@@ -48,4 +48,4 @@ Channel Variance    : [Ch0: 1.02, Ch1: 0.98, Ch2: 1.05, Ch3: 0.96]
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

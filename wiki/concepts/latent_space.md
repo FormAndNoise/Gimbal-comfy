@@ -122,4 +122,4 @@ You are not searching a library. You are filing your own coordinates.
 
 ---
 
-*Part of the **Gimbal Node Suite** documentation · Form & Noise Atelier*
+*Part of the **Gimbal Node Suite** documentation · Form & Noise*

@@ -45,4 +45,4 @@ likeness_mask = 0.0  ──▶ Style-Only Transfer (Lighting/brushwork only, zer
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

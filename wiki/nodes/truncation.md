@@ -45,4 +45,4 @@ In high-dimensional diffusion spaces, aggressive text guidance (CFG > 6.0) force
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

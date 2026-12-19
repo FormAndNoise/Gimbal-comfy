@@ -1,5 +1,5 @@
 """
-[Form & Noise Atelier — Gimbal Node Suite]
+[Form & Noise — Gimbal Node Suite]
 Precision Latent Flight Instruments for ComfyUI.
 """
 

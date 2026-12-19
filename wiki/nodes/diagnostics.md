@@ -122,4 +122,4 @@ The recommended diagnostics setup for a professional pipeline:
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

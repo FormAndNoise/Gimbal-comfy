@@ -136,4 +136,4 @@ After E2 normalization, μ-centered SLERP in the *normalized* space is equivalen
 
 ---
 
-*Page maintained by Form & Noise Atelier · Gimbal Node Suite documentation*
+*Page maintained by Form & Noise · Gimbal Node Suite documentation*

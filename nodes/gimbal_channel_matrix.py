@@ -5,7 +5,7 @@ from typing import Dict, Any, Tuple
 
 class GimbalChannelSplit:
     """
-    [Form & Noise Atelier — Gimbal Node Suite]
+    [Form & Noise — Gimbal Node Suite]
     
     Splits a multi-channel latent tensor into two sub-band groups (A and B).
     For SDXL (4 channels): split into [0:split] and [split:4].
@@ -57,7 +57,7 @@ class GimbalChannelSplit:
 
 class GimbalChannelMerge:
     """
-    [Form & Noise Atelier — Gimbal Node Suite]
+    [Form & Noise — Gimbal Node Suite]
     
     Recombines two sub-band latent groups along the channel dimension.
     Handles spatial dimension alignment if bands were resized or manipulated.
@@ -115,7 +115,7 @@ class GimbalChannelMerge:
 
 class GimbalChannelScale:
     """
-    [Form & Noise Atelier — Gimbal Node Suite]
+    [Form & Noise — Gimbal Node Suite]
     
     Independently scales individual channel band gains (e.g. boosting structural variance vs chrominance).
     """

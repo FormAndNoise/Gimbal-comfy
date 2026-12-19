@@ -74,4 +74,4 @@ $$\mathbf{z}(i, j) = \text{SLERP}_\mu\left(\mathbf{z}_0, \mathbf{z}_0 + \alpha_i
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

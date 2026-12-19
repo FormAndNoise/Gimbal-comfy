@@ -3,7 +3,7 @@ from typing import Dict, Any, Tuple
 
 class GimbalDiagnostics:
     """
-    [Form & Noise Atelier — Gimbal Node Suite]
+    [Form & Noise — Gimbal Node Suite]
     
     Comprehensive latent space telemetry and health diagnostics.
     Outputs primitive scalar values and a formatted flight log string.

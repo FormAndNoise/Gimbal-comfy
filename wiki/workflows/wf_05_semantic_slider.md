@@ -58,4 +58,4 @@ The right singular vectors $\mathbf{v}_k$ define orthogonal semantic axes (e.g. 
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

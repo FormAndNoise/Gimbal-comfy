@@ -82,4 +82,4 @@ $$S_i = \max\left(1, \text{round}\left(S_{\text{total}} \cdot \frac{d_g(\mathbf{
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

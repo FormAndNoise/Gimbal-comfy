@@ -1,5 +1,5 @@
 """
-[Form & Noise Atelier - Gimbal Node Suite]
+[Form & Noise - Gimbal Node Suite]
 LAMNr / Disentangled-Representation latent-space math primitives.
 
 Pure, highly-optimized PyTorch implementation of the core equations from:

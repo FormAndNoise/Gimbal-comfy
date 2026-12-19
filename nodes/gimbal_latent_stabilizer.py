@@ -1,5 +1,5 @@
 """
-[Form & Noise Atelier - Gimbal Node Suite]
+[Form & Noise - Gimbal Node Suite]
 
 Full LAMNr latent quality-improvement stack as a single ComfyUI node.
 

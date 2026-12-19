@@ -66,4 +66,4 @@ Architectural visualization requires rapid iteration over surface materials (e.g
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

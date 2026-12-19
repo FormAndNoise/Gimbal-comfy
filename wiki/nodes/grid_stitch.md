@@ -40,4 +40,4 @@ For a batch of 9 images with `columns = 3`:
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

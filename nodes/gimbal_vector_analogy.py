@@ -5,7 +5,7 @@ from typing import Dict, Any, Tuple, Optional
 
 class GimbalVectorAnalogy:
     """
-    [Form & Noise Atelier — Gimbal Node Suite]
+    [Form & Noise — Gimbal Node Suite]
     
     Performs classic concept analogy vector arithmetic:
     Target = C + strength * (A - B)

@@ -124,4 +124,4 @@ A component explaining >30% of variance is usually a dominant, interpretable att
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

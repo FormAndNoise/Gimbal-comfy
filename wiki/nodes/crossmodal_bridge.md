@@ -284,4 +284,4 @@ All tensor operations run inside `with torch.no_grad()`. Safe to run on CPU (key
 
 ---
 
-*Form & Noise Atelier — Gimbal Node Suite*
+*Form & Noise — Gimbal Node Suite*

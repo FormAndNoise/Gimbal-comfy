@@ -1,4 +1,4 @@
-﻿<!-- Gimbal Node Suite — Form & Noise Atelier -->
+﻿<!-- Gimbal Node Suite — Form & Noise -->
 <!-- Navigate latent space with precision flight instruments, not lottery prompts. -->
 
 # 🔀 Workflow 09: Subspace Material Matrix
@@ -207,5 +207,5 @@ Connect the Channel Merge output to a **Batch Latent** node (if available in you
 
 ---
 
-*Gimbal Node Suite — Form & Noise Atelier*
+*Gimbal Node Suite — Form & Noise*
 *Navigate latent space with precision flight instruments, not lottery prompts.*

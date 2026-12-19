@@ -32,14 +32,14 @@ Maintaining visual consistency across e-commerce catalogs or marketing campaigns
                                   [📍 GPS Anchor]
                                     select_index = 0
                                     save_waypoint = True
-                                    waypoint_name = "atelier_crimson_lighting_v1"
+                                    waypoint_name = "studio_crimson_lighting_v1"
                                             │
-                                     Saved to disk: output/gimbal/atelier_crimson_lighting_v1.json
+                                     Saved to disk: output/gimbal/studio_crimson_lighting_v1.json
 ```
 
 ### Stage 2: Orthogonal Transfer to New Products
 ```
-[📂 GPS Load] "atelier_crimson_lighting_v1.json" ──▶ BRAND_WAYPOINT_LATENT
+[📂 GPS Load] "studio_crimson_lighting_v1.json" ──▶ BRAND_WAYPOINT_LATENT
 
 [New Product Latent: Chair / Speaker] ──▶ PRODUCT_LATENT
 
@@ -72,4 +72,4 @@ Maintaining visual consistency across e-commerce catalogs or marketing campaigns
 
 ---
 
-*Part of the Gimbal Node Suite — Form & Noise Atelier*
+*Part of the Gimbal Node Suite — Form & Noise*

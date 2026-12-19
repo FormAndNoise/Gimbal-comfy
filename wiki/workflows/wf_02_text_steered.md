@@ -1,4 +1,4 @@
-﻿<!-- Gimbal Node Suite — Form & Noise Atelier -->
+﻿<!-- Gimbal Node Suite — Form & Noise -->
 <!-- Navigate latent space with precision flight instruments, not lottery prompts. -->
 
 # 🌉 Workflow 02: Text-Steered Lighting
@@ -173,5 +173,5 @@ The Bridge's `Keyword_Heuristics` mode maps individual words to pre-learned late
 
 ---
 
-*Gimbal Node Suite — Form & Noise Atelier*
+*Gimbal Node Suite — Form & Noise*
 *Navigate latent space with precision flight instruments, not lottery prompts.*

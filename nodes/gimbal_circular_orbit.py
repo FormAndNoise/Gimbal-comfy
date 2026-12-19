@@ -7,7 +7,7 @@ from typing import Dict, Any, Tuple, Optional
 
 class GimbalCircularOrbit:
     """
-    [Form & Noise Atelier — Gimbal Node Suite]
+    [Form & Noise — Gimbal Node Suite]
     
     Generates a closed-loop circular or harmonic trajectory through latent space.
     Ideal for seamless looping animations and continuous orbital auditing.
