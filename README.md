@@ -96,11 +96,13 @@ Every diffusion artist knows the feeling: you have a vivid creative vision, but 
 ### What Works Today, Test Conditions & Known Limitations
 
 - **What works today**: All 19 ComfyUI nodes load under `Gimbal/*`, supporting 4-channel (SD 1.5 / SDXL) and 16-channel (SD 3.5 / FLUX.1) latent tensors, GPS JSON waypoint save/reload, 2D manifold grids, circular orbits, channel splitting/merging, and latent diagnostics.
-- **How it was tested**: Verified across 225 test functions in [`test_suite/`](./test_suite/) (unit math tests plus live ComfyUI API workflow tests) and 206 archived visual renders generated on a local NVIDIA RTX 3060 (12 GB VRAM). See [Failure Case Studies & Remediations](./wiki/concepts/failure_case_studies.md) for documented failure modes caught during test runs.
+- **How it was tested (two distinct layers)**:
+  - **Automated CPU unit tests (CI verified)**: [`test_suite/tests/`](./test_suite/tests/) runs on CPU PyTorch in GitHub Actions ([CPU Unit Tests workflow](https://github.com/FormAndNoise/Gimbal-comfy/actions)), testing mathematical primitives ($\mu$-SLERP, LAMNr operations, 4ch/16ch channel ops), GPS waypoint hashing/IO, and node contracts (215 CPU unit test functions across 7 files; CUDA-only checks skip cleanly when no GPU is present, and `test_gimbal_nodes.py` targets a live local ComfyUI server).
+  - **Manual GPU visual validation**: 206 archived visual test renders ([`assets/test_runs/`](./assets/test_runs/)) generated on a local NVIDIA RTX 3060 (12 GB VRAM) to evaluate visual coherence and document real failure modes in [Failure Case Studies](./wiki/concepts/failure_case_studies.md).
 - **Known limitations**:
-  - **Silhouette and geometry preservation is empirical, not an absolute 100% lock.** Results depend on keeping refinement denoise in the `0.45–0.60` range, lowering CFG to `3.5–4.5`, and pairing aggressive steering with `GimbalLatentStabilizer`.
-  - **Checkpoint and domain variance**: Channel separation and Cross-Modal Bridge keyword projections behave differently across SDXL vs. FLUX checkpoints and across subjects; tune strength and denoise per checkpoint.
-  - **Timing matters**: Concept blending (SLERP) works cleanly on Step-0 initial noise, whereas mid-denoise blending produces boundary artifacts.
+  - **Silhouette and geometry preservation is empirical, not an absolute 100% lock.** Observed results depend on keeping refinement denoise in the tested `0.45–0.60` band, moderate CFG (`3.5–4.5`), and pairing aggressive steering with `GimbalLatentStabilizer`.
+  - **Checkpoint and domain variance**: Channel separation and Cross-Modal Bridge keyword lookup behave differently across SDXL vs. FLUX checkpoints and across subjects; tune strength and denoise per checkpoint.
+  - **Timing matters**: Concept blending (SLERP) worked cleanly in testing on Step-0 initial noise, whereas mid-denoise blending produced boundary artifacts. Explanations of internal model mechanics in the wiki are working hypotheses rather than direct internal layer measurements.
 
 ---
 
